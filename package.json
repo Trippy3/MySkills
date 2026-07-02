@@ -1,0 +1,13 @@
+{
+  "name": "@trippy3/my-skills",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Public Agent Skills repository for Claude Code plugins, gh skill, and npx skills.",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-root-skills.mjs",
+    "validate": "node scripts/validate-skills.mjs",
+    "publish:check": "gh skill publish --dry-run"
+  },
+  "devDependencies": {}
+}

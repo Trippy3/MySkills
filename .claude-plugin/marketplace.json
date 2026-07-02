@@ -1,0 +1,17 @@
+{
+  "name": "public-skills",
+  "description": "Public agent skills maintained by Trippy3.",
+  "owner": {
+    "name": "Trippy3"
+  },
+  "plugins": [
+    {
+      "name": "public-skills",
+      "source": "./plugins/public-skills",
+      "description": "A collection of reusable coding, writing, review, and workflow skills.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["agent-skills", "claude-code", "coding-agent"]
+    }
+  ]
+}

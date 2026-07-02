@@ -1,0 +1,12 @@
+{
+  "name": "public-skills",
+  "displayName": "Trippy3 Public Skills",
+  "version": "0.1.0",
+  "description": "Reusable Agent Skills for coding, reviews, documentation, and visual explanation workflows.",
+  "author": {
+    "name": "Trippy3"
+  },
+  "license": "MIT",
+  "keywords": ["agent-skills", "claude-code", "github-copilot", "codex"],
+  "skills": "./skills"
+}
